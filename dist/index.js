@@ -32,7 +32,7 @@ function resolveParents(open, linkOf) {
   return result;
 }
 
-var src_default = Plugin.define({
+var index_default = Plugin.define({
   id: "better-tabs.server",
   async setup(ctx) {
     if (ctx.options?.subSessions === false)
@@ -65,5 +65,5 @@ var src_default = Plugin.define({
   }
 });
 export {
-  src_default as default
+  index_default as default
 };
